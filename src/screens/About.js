@@ -1,12 +1,10 @@
 import React from "react";
 import { View, Text, StyleSheet, Button } from "react-native";
 
-const Home = ({ navigation }) => {
+const About = ({ navigation }) => {
     return (
         <View style={styles.container}>
-            <Text>Welcome to Home</Text>
-            <Button title="Go to About Screen"
-                        onPress={() => navigation.navigate("Home.js")}/>
+            <Text>Welcome to About Screen</Text>
         </View>
     );
 };
@@ -14,7 +12,10 @@ const Home = ({ navigation }) => {
 const styles = StyleSheet.create({
     container: {
         flex: 1,
+        backgroundColor: "#fff",
+        alignItems: "center",
+
     }
 })
 
-export default Home
+export default About
