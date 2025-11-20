@@ -1,0 +1,22 @@
+[
+    {
+        "ScreenName": "Home",
+        "Component": "Home",
+        "DrawerIcon": "home"
+    },
+    {
+        "ScreenName": "About",
+        "Component": "About",
+        "DrawerIcon": "about"
+    },
+    {
+        "ScreenName": "Contact",
+        "Component": "Contact",
+        "DrawerIcon": "contact"
+    },
+    {
+        "ScreenName": "Profile",
+        "Component": "Profile",
+        "DrawerIcon": "profile"
+    }
+]

@@ -31,4 +31,20 @@ const AboutNavigator = ({ navigation }) => {
     );
 };
 
-export { MainStackNavigator, AboutNavigator};
+const ContactNavigator = ({ navigation }) => {
+    return (
+        <Stack.Navigator screenOptions={screenOptionStyle}>
+            <Stack.Screen name="Contact" component={Contact} />
+        </Stack.Navigator>
+    );
+};
+
+const ProfileNavigator = ({ navigation }) => {
+    return (
+        <Stack.Navigator screenOptions={screenOptionStyle}>
+            <Stack.Screen name="Profile" component={Profile} />
+        </Stack.Navigator>
+    );
+};
+
+export { MainStackNavigator, AboutNavigator, ContactNavigator, ProfileNavigator};

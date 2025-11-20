@@ -11,7 +11,7 @@ const BottomTabNavigator = () => {
                 tabBaractiveTintiColor: "white",
                 tabBarinactiveTintColor: "lightgray",
                 tabBarstyle: {
-                    backgroundColor: "#FF6347"
+                    backgroundColor: "#384053"
                 },
                 tablabelStyle: {
                     fontSize: 12,
